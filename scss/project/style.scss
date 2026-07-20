@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(250, 246, 246);
+    display: flex;
+    gap: 10px;
+
+    section{
+        background-color: red;
+        color: aquamarine;
+        flex-grow: 1;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+        
+        transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+        cursor: pointer;
+
+    }
+
+    section:nth-child(1){
+        background-image: url(./ironman.jpg);
+        
+    }
+    section:nth-child(2){
+        background-image: url(./SpiderMan.jpg);
+
+    }
+    section:nth-child(3){
+        background-image: url(./thor.jpg);
+    }
+    section:nth-child(4){
+        background-image: url(./scarletwitch.jpg);
+    }
+    section:nth-child(5){
+        background-image: url(./captainmarvel.jpg);
+    }
+
+    section:hover{
+        flex-grow: 3;
+    }
+}

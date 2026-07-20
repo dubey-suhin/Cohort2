@@ -1,0 +1,7 @@
+@mixin button_style($bg-color, $text-color, $padding){
+    background-color: $bg-color;
+    color: $text-color;
+    padding: $padding;
+    margin: 5px;
+    font-size: 40;
+}
